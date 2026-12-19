@@ -1,0 +1,11 @@
+ref/jw02418-o001_t046_nirspec_prism-clear_s3d.fits
+ref/jw02418-o009_t006_nirspec_prism-clear_s3d.fits
+ref/jw02418-o011_t007_nirspec_prism-clear_s3d.fits
+ref/jw02418-o012_t010_nirspec_prism-clear_s3d.fits
+ref/jw02418-o013_t012_nirspec_prism-clear_s3d.fits
+ref/jw02418-o022_t041_nirspec_prism-clear_s3d.fits
+ref/jw02418-o025_t027_nirspec_prism-clear_s3d.fits
+ref/jw02418-o027_t020_nirspec_prism-clear_s3d.fits
+ref/jw02418-o032_t030_nirspec_prism-clear_s3d.fits
+ref/jw04627-o004_t002_nirspec_g395m-f290lp_s3d.fits
+ref/jw04627-o005_t003_nirspec_g395m-f290lp_s3d.fits

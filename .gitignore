@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+*.fits
+*.part
+search/data/
+search/cache/
+search/cache_g/
+search/out/
