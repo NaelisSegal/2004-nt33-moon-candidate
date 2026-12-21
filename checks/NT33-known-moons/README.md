@@ -52,6 +52,7 @@ The 81-object search (../../search) agrees where it can reach: Mors–Somnus is 
 6. summarize.py: one row per visit in ../../measurements/known-moons-test.csv, and the rule counts.
 7. plot.py: ../../images/nt33-known-moons-test.png. The no-moon objects shown are the nine comparison objects of ../NT33-review, chosen before this test, and 2003 FY128.
 8. search_compare.py: the comparison with the search output.
+9. slice_axis.py: for each exposure, the angle between the fitted direction and the IFU slices, and the direction in which the single-source fit is widest. Output slice_axis.csv, used in ../NT33-glare.
 
 ## Reproduction
 
@@ -64,6 +65,7 @@ python3 fits.py
 python3 lempo.py
 python3 summarize.py
 python3 plot.py
+python3 slice_axis.py
 ```
 
 eph.py needs network access and is only needed to rebuild eph.json. search_compare.py needs the search to have been run.

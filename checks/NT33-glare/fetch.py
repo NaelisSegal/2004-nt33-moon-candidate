@@ -8,7 +8,7 @@ def get(path):
     path = Path(path)
     if path.exists():
         return
-    path.parent.mkdir(exist_ok=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
     with requests.get(
         "https://mast.stsci.edu/api/v0.1/Download/file",
         params={"uri": "mast:JWST/product/" + path.name},

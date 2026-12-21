@@ -9,3 +9,5 @@ ref/jw02418-o027_t020_nirspec_prism-clear_s3d.fits
 ref/jw02418-o032_t030_nirspec_prism-clear_s3d.fits
 ref/jw04627-o004_t002_nirspec_g395m-f290lp_s3d.fits
 ref/jw04627-o005_t003_nirspec_g395m-f290lp_s3d.fits
+ref/suspects/jw02418-o116_t018_nirspec_prism-clear_s3d.fits
+ref/suspects/jw02418-o048_t047_nirspec_prism-clear_s3d.fits
