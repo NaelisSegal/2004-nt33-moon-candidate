@@ -43,7 +43,7 @@ for i, v in enumerate(BOTTOM):
     r = rows[v]
     ax = fig.add_axes([0.05 + 0.19 * (i % 5), 0.235 - 0.19 * (i // 5), 0.115, 0.115 * 11 / 9.4])
     o = r["object"]
-    dial(ax, r, o[:4] + " " + o[4:], "passed the rule by chance" if v == "jw02418116001" else "", False)
+    dial(ax, r, o[:4] + " " + o[4:], "directions nearly agree" if v == "jw02418116001" else "", False)
 fig.text(0.035, 0.955, "Does the method find moons that are already known?", fontsize=20, weight="bold", color=INK)
 fig.text(0.035, 0.915, "Each blue dot is one Webb exposure: the direction in which the fit puts a second source beside the object.", fontsize=11.5, color=INK)
 fig.text(0.035, 0.885, "A real companion gets the same direction every time. With no companion the direction jumps around.", fontsize=11.5, color=INK)
@@ -53,5 +53,5 @@ lx.plot(0.335, 0.5, marker=(3, 0, 180), color=ORBIT, ms=12, mec="white", mew=1.2
 fig.text(0.035, 0.79, "Known moons, and 2004 NT33", fontsize=13, weight="bold", color=INK)
 fig.add_artist(plt.Line2D([0.805, 0.805], [0.50, 0.775], color=RING, lw=1))
 fig.text(0.035, 0.435, "Objects with no known moon", fontsize=13, weight="bold", color=INK)
-fig.text(0.035, 0.408, "The nine comparison objects from the earlier checks, plus the one object out of 51 that passed the same-direction rule by chance.", fontsize=10, color=SOFT)
+fig.text(0.035, 0.408, "Ten of those tested. Only the last one, 2003 FY128, has directions that nearly agree. The cause is not known.", fontsize=10, color=SOFT)
 fig.savefig("../../images/nt33-known-moons-test.png", dpi=130)

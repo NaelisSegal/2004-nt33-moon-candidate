@@ -24,7 +24,7 @@ Objects with no known moon: 51 visits with four exposures. The fit still returns
 
 Direction rule: all four exposures within 10° of their mean direction. Strict version: also no exposure within 0.03″ of the window's inner edge.
 
-* Plain rule: 2 of 51 no-moon visits pass. One is 2003 FY128 (±9.5°, at the inner edge in 3 of 4 exposures, 1–6%). The other is the January 2023 visit of 2005 QU182, where a bright stripe crosses the image and the fit locks onto the stripe; the July 2023 repeat is clean and does not pass.
+* Plain rule: 2 of 51 no-moon visits pass. One is 2003 FY128 (±9.5°, at the inner edge in 3 of 4 exposures, 1–6%). The cause is not known: it could be pixel effects that happened to line up, a defect of that visit, or a faint close companion. Split into three wavelength bands, 8 of its 12 fits keep that direction, against 12 of 12 for 2004 NT33 and 11 of 12 for 2002 UX25. The other is the January 2023 visit of 2005 QU182, where a bright stripe crosses the image and the fit locks onto the stripe; the July 2023 repeat is clean and does not pass.
 * Strict rule: only that stripe image passes. Setting it aside, 0 of 50.
 * 2004 NT33 and Lempo pass the strict rule. 2002 UX25 passes the plain rule.
 
@@ -50,7 +50,7 @@ The 81-object search (../../search) agrees where it can reach: Mors–Somnus is 
 4. fits.py: the pair fit on all 300 PRISM exposures, both windows. Output fits.csv.
 5. lempo.py: the three-body prediction. Output lempo_prediction.json.
 6. summarize.py: one row per visit in ../../measurements/known-moons-test.csv, and the rule counts.
-7. plot.py: ../../images/nt33-known-moons-test.png.
+7. plot.py: ../../images/nt33-known-moons-test.png. The no-moon objects shown are the nine comparison objects of ../NT33-review, chosen before this test, and 2003 FY128.
 8. search_compare.py: the comparison with the search output.
 
 ## Reproduction
