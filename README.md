@@ -18,7 +18,7 @@ I used Claude to look through public Webb images of 81 distant objects for hidde
 
 ## Test on known moons
 
-The same method was run on objects whose moons are already known. It finds the moons of Lempo, 2002 UX25, Salacia and Borasisi in the directions their published orbits give. On 50 objects with no known moon it finds nothing that holds steady from one exposure to the next the way the spot beside 2004 NT33 does. [Details and limits](checks/NT33-known-moons/README.md).
+The same method was run on objects whose moons are already known. It finds the moons of Lempo, 2002 UX25, Salacia and Borasisi in the directions their published orbits give. On 49 objects with no known moon it finds nothing that holds steady from one exposure to the next the way the spot beside 2004 NT33 does. [Details and limits](checks/NT33-known-moons/README.md).
 
 ![The direction found in each exposure, for known moons, 2004 NT33 and objects with no known moon](images/nt33-known-moons-test.png)
 

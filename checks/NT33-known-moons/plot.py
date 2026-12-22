@@ -53,5 +53,5 @@ lx.plot(0.335, 0.5, marker=(3, 0, 180), color=ORBIT, ms=12, mec="white", mew=1.2
 fig.text(0.035, 0.79, "Known moons, and 2004 NT33", fontsize=13, weight="bold", color=INK)
 fig.add_artist(plt.Line2D([0.805, 0.805], [0.50, 0.775], color=RING, lw=1))
 fig.text(0.035, 0.435, "Objects with no known moon", fontsize=13, weight="bold", color=INK)
-fig.text(0.035, 0.408, "Ten examples. Of the 50 objects tested, one has directions that nearly agree; the cause is not known.", fontsize=10, color=SOFT)
+fig.text(0.035, 0.408, "Ten examples. Of the 49 objects tested, one has directions that nearly agree; the cause is not known.", fontsize=10, color=SOFT)
 fig.savefig("../../images/nt33-known-moons-test.png", dpi=130)

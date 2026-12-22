@@ -4,7 +4,7 @@ import numpy as np
 
 NUMBER = {"SALACIA": 120347, "2007UK126": 229762, "2001QY297": 275809, "MORS-SOMNUS": 341520, "TYPHON": 42355,
           "2002UX25": 55637, "1999RZ253": 66652, "2003MW12": 174567, "QUAOAR": 50000, "2007OR10": 225088,
-          "1999TC36": 47171, "2004NT33": 444030, "HUYA": 38628, "SILA-NUMAN": 79360}
+          "1999TC36": 47171, "2004NT33": 444030, "HUYA": 38628, "SILA-NUMAN": 79360, "2005EF298": 469705}
 visits = collections.defaultdict(list)
 for target, program, fn, exptime, mjd in json.load(open("../../search/manifest.json")):
     visits[(target, fn[:13])].append(mjd + exptime / 86400 / 2)

@@ -10,7 +10,8 @@ import numpy as np
 
 # Listed as multiple (or ringed) in Johnston's archive, or the candidate itself. Everything else counts as "no known moon".
 KNOWN = {"SALACIA", "2002UX25", "1999RZ253", "2003MW12", "2007UK126", "1999TC36", "2001QY297", "MORS-SOMNUS", "TYPHON", "HUYA",
-         "SILA-NUMAN", "QUAOAR", "2007OR10", "1995TL8", "2004PF115", "2002TC302", "2013XZ8", "CHARIKLO"}
+         "SILA-NUMAN", "QUAOAR", "2007OR10", "1995TL8", "2004PF115", "2002TC302", "2013XZ8", "CHARIKLO",
+         "2005EF298", "2002MS4"}  # these two are listed there by name (|=Kagara and !Haunu, Mani); added 22 December 2026
 SPOILED = {"jw02418033001": "bright stripe across the image; the fit locked onto the stripe"}
 pred = {r["manifest_name"]: r for r in csv.DictReader(open("predictions.csv")) if "mirror" not in r["object"]}
 lempo = json.load(open("lempo_prediction.json"))

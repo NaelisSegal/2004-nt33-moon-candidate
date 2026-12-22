@@ -32,7 +32,7 @@ In the common band the excess was positive with every template, spanning 10.5–
 
 The Webb instrument cuts the view into thin strips called slices. NT33's spot lies 19–25° from the slice direction in 2022 and about 25° from it in 2024, at opposite ends. The single-source fit is also wider along that direction in every NT33 exposure (../NT33-known-moons/slice_axis.csv).
 
-Among the 50 objects with no known moon in ../NT33-known-moons, the false second source that the pair fit returns points across the slices more often than along them. Only two, 2003 FY128 and 2005 CC79, keep a steady direction close to the slices, on one end, in all four exposures. So an instrument effect along the slices could produce a steady false direction.
+Among the 49 objects with no known moon in ../NT33-known-moons, the false second source that the pair fit returns points across the slices more often than along them. Only two, 2003 FY128 and 2005 CC79, keep a steady direction close to the slices, on one end, in all four exposures. So an instrument effect along the slices could produce a steady false direction.
 
 suspects.py runs the subtraction above on those two, at the spot the pair fit found (0.195″, at about 262°), with the nine PRISM controls as templates. Neither leaves more than 4.4% at any angle at that distance, inside the 5.6% the controls leave. At NT33's distance they leave at most 2.9%. NT33, run the same way, keeps 9.9%, 11.5% and 27.0% in the three 2022 bands. The pair fit put both spots at the inner edge of its window, so anything closer in than about 0.2″ is not tested.
 

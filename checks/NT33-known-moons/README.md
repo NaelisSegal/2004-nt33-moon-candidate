@@ -14,19 +14,20 @@ Pair fit from ../NT33-review/fitting.py, unchanged, with the separation window u
 | 2002 UX25 | 0.15″, PA 147°, 10% | PA 145°, 158°, 156°, 155° |
 | Salacia | 0.15″, PA 40°, 11% | PA 47°, 35° (two exposures only) |
 | Borasisi | 0.20″, PA 98°, 66% | 0.20–0.24″, PA 99°, 99°, 277°, 111° |
+| 2005 EF298 (ǂKá̦gára) | 0.22″, PA 302°, 58% | 0.20–0.25″, PA 170°, 307°, 295°, 309° |
 | Varda | 0.13–0.14″, PA 235–245°, 26% | PA 222°, 265°, 133°, 272° |
 | 2007 UK126 | 0.19″, PA 240°, 3% | PA 58°, 246°, 262°, 249°, at the brightness of objects with no moon |
 | 2004 NT33 | (the candidate) | 0.24–0.28″, PA 180°, 178°, 184°, 183°, 5–11% |
 
-Borasisi's 277° is the same line with the two nearly equal bodies swapped.
+Borasisi and 2005 EF298 each match in three exposures of four. Borasisi's 277° is the same line with the two nearly equal bodies swapped. 2005 EF298's 170° is a miss: the fit stopped at the inner edge of the window on a faint false source. The wider window gives 294° in that exposure.
 
-Objects with no known moon: 51 visits with four exposures. The fit still returns a second source for every one (flux ratio mostly 2–13%, median 4%), at the inner edge of the window in 179 of 200 exposures, and its direction changes between exposures by about 100° (middle half 80–150°).
+Objects with no known moon: 50 visits with four exposures. The fit still returns a second source for every one (flux ratio mostly 2–12%, median 4%), at the inner edge of the window in 177 of 196 exposures, and its direction changes between exposures by about 100° (middle half 80–150°).
 
 Direction rule: all four exposures within 10° of their mean direction. Strict version: also no exposure within 0.03″ of the window's inner edge.
 
-* Plain rule: 2 of 51 no-moon visits pass. One is 2003 FY128 (±9.5°, at the inner edge in 3 of 4 exposures, 1–6%). The cause is not known: it could be pixel effects that happened to line up, a defect of that visit, or a faint close companion. Split into three wavelength bands, 8 of its 12 fits keep that direction, against 12 of 12 for 2004 NT33 and 11 of 12 for 2002 UX25. The other is the January 2023 visit of 2005 QU182, where a bright stripe crosses the image and the fit locks onto the stripe; the July 2023 repeat is clean and does not pass.
-* Strict rule: only that stripe image passes. Setting it aside, 0 of 50.
-* 2004 NT33 and Lempo pass the strict rule. 2002 UX25 passes the plain rule.
+* Plain rule: 2 of 50 no-moon visits pass. One is 2003 FY128 (±9.5°, at the inner edge in 3 of 4 exposures, 1–6%). The cause is not known: it could be pixel effects that happened to line up, a defect of that visit, or a faint close companion. Split into three wavelength bands, 8 of its 12 fits keep that direction, against 12 of 12 for 2004 NT33 and 11 of 12 for 2002 UX25. The other is the January 2023 visit of 2005 QU182, where a bright stripe crosses the image and the fit locks onto the stripe; the July 2023 repeat is clean and does not pass.
+* Strict rule: only that stripe image passes. Setting it aside, 0 of 49.
+* 2004 NT33 and Lempo pass the strict rule. 2002 UX25 passes the plain rule. Borasisi and 2005 EF298 fail both, because of their one odd exposure, so the rule can miss a real companion.
 
 The 81-object search (../../search) agrees where it can reach: Mors–Somnus is found at 1.12″, PA 80° (orbit: 1.09″, PA 78°), and 2001 QY297 at 0.41″, PA 76° (orbit: 0.38″, PA 256°, the same line with the other member taken as the main body). The spot it lists beside 2002 UX25 (0.25″, PA 143°) lies in the direction of the known moon (PA 147°), further out and fainter than the moon; the search ignores anything inside 0.25″, so this is probably the moon's outer edge.
 
@@ -34,9 +35,10 @@ The 81-object search (../../search) agrees where it can reach: Mors–Somnus is 
 
 * The direction rule was noticed after the first 17 objects had been run. It was written down before the other objects were run. The stripe in the 2005 QU182 image was identified by eye after it passed.
 * Below about 0.2″ the fit gives a direction but no usable separation or brightness. With a wider window (0.10–0.50″, columns `wide_*` in fits.csv) every object, with or without a moon, gets a close-in second source at 0.10–0.16″ with a large flux ratio. Two of NT33's four exposures do this too. Undersampling of the core at 0.1″ per pixel is the likely cause.
-* Per exposure, NT33's flux ratio (5–11%) is inside the no-moon range (mostly 2–13%), so brightness alone does not separate them. In the combined cube it was 9% against at most 3% for the comparison objects (../NT33-review).
+* Per exposure, NT33's flux ratio (5–11%) is inside the no-moon range (mostly 2–12%), so brightness alone does not separate them. In the combined cube it was 9% against at most 3% for the comparison objects (../NT33-review).
 * With two exposures the direction rule says little: 1999 KR16 has no known moon and its two exposures agree to 3°. Salacia counts only because the direction matches the orbit.
 * 2007 UK126's moon (3% as bright) is not recovered. Varda's (0.13–0.14″) matches loosely. 2001 QY297 and Mors–Somnus are too wide and too equal for this fit; only the search finds them.
+* Correction, 22 December 2026: 2005 EF298 and 2002 MS4 were first counted as having no known moon. Both are in Johnston's archive under their names (ǂKá̦gára and ǃHãunu; Máni, whose companion was announced in May 2026). The counts above are corrected. 2002 MS4 has two exposures and was never in them.
 * Typhon (0.08″), Huya and Sila–Nunam are too close to test. Quaoar's and Gonggong's moons are too faint, and their pages give no single orbit.
 * "No known moon" means not listed in Johnston's archive of asteroids with satellites (linked in ../NT33-review) in its 13 December 2026 version. 2002 TC302, one of the nine comparison objects of the earlier checks, is listed there for a suspected close companion that has not been imaged; summarize.py counts it with the known multiples, and the picture shows it with the comparison objects.
 * Lempo is a triple. The prediction integrates three point masses from the best fit of [Ragozzine et al. 2024](https://arxiv.org/abs/2403.12785) with the outer moon's six elements refitted to the nine Hubble positions of [Benecchi et al. 2010](https://arxiv.org/abs/0912.2074) (χ² 7.6 for 12 degrees of freedom; refitted elements inside the 2024 paper's ranges). Masses and the inner orbit are fixed as printed, and no J2 is included. The mean longitude printed in the 2010 paper's Table 4 does not reproduce that paper's own positions with this code; the 2024 mean anomaly does.
