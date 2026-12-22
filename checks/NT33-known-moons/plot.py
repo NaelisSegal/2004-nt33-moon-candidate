@@ -11,7 +11,7 @@ rows = {r["visit"]: r for r in csv.DictReader(open("../../measurements/known-moo
 TOP = [("jw02418006001", "Lempo", "known moon, 13% as bright"), ("jw02418007001", "2002 UX25", "known moon, 10% as bright"),
        ("jw01191016001", "Salacia", "known moon, 11% as bright\n(only 2 exposures)"), ("jw02418056001", "Borasisi", "known partner, 66% as bright\n(one exposure swaps the two)"),
        ("jw02418124001", "2004 NT33", "the possible moon")]
-BOTTOM = ["jw02418001001", "jw02418009001", "jw02418011001", "jw02418012001", "jw02418013001", "jw02418022001", "jw02418025001",
+BOTTOM = ["jw02418001001", "jw02418009001", "jw02418011001", "jw02418012001", "jw02418015001", "jw02418022001", "jw02418025001",
           "jw02418027001", "jw02418032001", "jw02418116001"]
 plt.rcParams["font.family"] = ["Helvetica", "Arial", "DejaVu Sans"]
 fig = plt.figure(figsize=(11, 9.4), facecolor="white")

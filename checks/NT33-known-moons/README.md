@@ -40,7 +40,7 @@ The 81-object search (../../search) agrees where it can reach: Mors–Somnus is 
 * 2007 UK126's moon (3% as bright) is not recovered. Varda's (0.13–0.14″) matches loosely. 2001 QY297 and Mors–Somnus are too wide and too equal for this fit; only the search finds them.
 * Correction, 22 December 2026: 2005 EF298 and 2002 MS4 were first counted as having no known moon. Both are in Johnston's archive under their names (ǂKá̦gára and ǃHãunu; Máni, whose companion was announced in May 2026). The counts above are corrected. 2002 MS4 has two exposures and was never in them.
 * Typhon (0.08″), Huya and Sila–Nunam are too close to test. Quaoar's and Gonggong's moons are too faint, and their pages give no single orbit.
-* "No known moon" means not listed in Johnston's archive of asteroids with satellites (linked in ../NT33-review) in its 13 December 2026 version. 2002 TC302, one of the nine comparison objects of the earlier checks, is listed there for a suspected close companion that has not been imaged; summarize.py counts it with the known multiples, and the picture shows it with the comparison objects.
+* "No known moon" means not listed in Johnston's archive of asteroids with satellites (linked in ../NT33-review) in its 13 December 2026 version. 2002 TC302, one of the nine comparison objects of the earlier checks, is listed there for a suspected close companion that has not been imaged; summarize.py counts it with the known multiples, and the picture leaves it out.
 * Lempo is a triple. The prediction integrates three point masses from the best fit of [Ragozzine et al. 2024](https://arxiv.org/abs/2403.12785) with the outer moon's six elements refitted to the nine Hubble positions of [Benecchi et al. 2010](https://arxiv.org/abs/0912.2074) (χ² 7.6 for 12 degrees of freedom; refitted elements inside the 2024 paper's ranges). Masses and the inner orbit are fixed as printed, and no J2 is included. The mean longitude printed in the 2010 paper's Table 4 does not reproduce that paper's own positions with this code; the 2024 mean anomaly does.
 * The fit, the comparison images and the candidate all come from the same instrument mode, so a fault of the mode that only shows for some objects is not excluded.
 
@@ -52,7 +52,7 @@ The 81-object search (../../search) agrees where it can reach: Mors–Somnus is 
 4. fits.py: the pair fit on all 300 PRISM exposures, both windows. Output fits.csv.
 5. lempo.py: the three-body prediction. Output lempo_prediction.json.
 6. summarize.py: one row per visit in ../../measurements/known-moons-test.csv, and the rule counts.
-7. plot.py: ../../images/nt33-known-moons-test.png. The no-moon objects shown are the nine comparison objects of ../NT33-review, chosen before this test, and 2003 FY128.
+7. plot.py: ../../images/nt33-known-moons-test.png. The no-moon objects shown are eight of the nine comparison objects of ../NT33-review, chosen before this test, 2010 VZ98 and 2003 FY128. 2010 VZ98 replaced 2002 TC302 on 22 December 2026: it is the next no-moon object with four exposures in visit order.
 8. search_compare.py: the comparison with the search output.
 9. slice_axis.py: for each exposure, the angle between the fitted direction and the IFU slices, and the direction in which the single-source fit is widest. Output slice_axis.csv, used in ../NT33-glare.
 
