@@ -16,6 +16,12 @@ I used Claude to look through public Webb images of 81 distant objects for hidde
 | Brightness compared with 2004 NT33 (3.35–4.35 µm) | 11.5% | 11.7% |
 | Exposures it shows up in | 4 of 4 | 4 of 4 |
 
+## Not just a reflection
+
+In the colours that water ice absorbs, NT33 dims much more than the spot does, in both years. A reflection of NT33 would dim along with it. The spot also stays at about the same distance in every colour, while glare would spread out. [Details and limits](checks/NT33-ice-band/README.md).
+
+![The spot's brightness and distance against wavelength](images/nt33-ice-band.png)
+
 ## Test on known moons
 
 The same method was run on objects whose moons are already known. It finds the moons of Lempo, 2002 UX25, Salacia and Borasisi in the directions their published orbits give. On 49 objects with no known moon it finds nothing that holds steady from one exposure to the next the way the spot beside 2004 NT33 does. [Details and limits](checks/NT33-known-moons/README.md).
@@ -33,7 +39,7 @@ The same method was run on objects whose moons are already known. It finds the m
 
 - `images/`: the pictures
 - `measurements/`: the spot's position in each exposure, the glare test numbers, and the known-moon test numbers
-- `checks/`: the checks on this spot, with code and [technical notes](checks/NT33-review/README.md), including [the glare test](checks/NT33-glare/README.md) and [the test on known moons](checks/NT33-known-moons/README.md)
+- `checks/`: the checks on this spot, with code and [technical notes](checks/NT33-review/README.md), including [the glare test](checks/NT33-glare/README.md), [the test on known moons](checks/NT33-known-moons/README.md) and [the ice band](checks/NT33-ice-band/README.md)
 - `search/`: the search that found it
 
 ## Data
