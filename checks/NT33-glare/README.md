@@ -1,6 +1,6 @@
 # Testing asymmetric glare at (444030) 2004 NT33
 
-Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one find, the spot beside 2004 NT33.
+Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one candidate, [the spot beside 2004 NT33](../NT33-summary/README.md).
 
 Follow-up to the NT33-review analysis, 19 December 2026.
 

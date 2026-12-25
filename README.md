@@ -1,64 +1,55 @@
 # Looking for moons and gas around distant icy worlds
 
-The James Webb Space Telescope has looked at many small, icy worlds out around Neptune and beyond, and the images are public. I used Claude to search them for two things: hidden moons, and gas leaking into space.
-
-| Search | Objects | Result |
-|---|---|---|
-| [Moons, first search](search/README.md) | 81 | One strong candidate, beside [2004 NT33](#the-strongest-find-2004-nt33) |
-| [Moons, second search](checks/23-more-objects/README.md) | 23 more | No new moon |
-| [Gas](checks/gas-search/README.md) | about 100 | No new leak. Gas found on objects already known to have it |
+The James Webb Space Telescope has looked at many small, icy worlds out around Neptune and beyond, and the images are public. I used Claude to search them for two things: bright moons, and gas leaking into space.
 
 The analysis was done by an AI (Claude), and has not been confirmed by a professional astronomer.
 
-## The strongest find: 2004 NT33
+## Finding bright moons
 
-2004 NT33 is an icy object about 420 km wide, out past Neptune. Public James Webb images from December 2022 and November 2024 show a faint spot right beside it, about 12% as bright in the same infrared band. It may be a moon.
+A moon close to one of these objects is hidden in its glare. The search takes away the object's own light, then looks for a second point of light beside it. The point has to show up in at least three of four exposures and stay with the object as it moves.
 
-Krishiv Thakuria reported the same candidate first ([Skydex, 17 December 2026](https://skydex.org/2004-nt33-companion)). I found it separately and learned of their work afterwards.
+It was run on 104 objects: [81 first](search/README.md), then [23 more](checks/23-more-objects/README.md) with the same method.
 
-![2004 NT33 in 2022 and 2024, with a different object for comparison](images/nt33-simple.png)
+### It finds moons we already know about
 
-### Measurements
-
-| | 6 December 2022 | 7 November 2024 |
-|---|---|---|
-| Distance from 2004 NT33 on the sky | 0.25″ | 0.22″ |
-| Same, in kilometres | about 7,200 km | about 6,400 km |
-| Direction, from north through east | 186° | 20° |
-| Brightness compared with 2004 NT33 (3.35–4.35 µm) | 11.5% | 11.7% |
-| Exposures it shows up in | 4 of 4 | 4 of 4 |
-
-### Not just a reflection
-
-In the colours that water ice absorbs, NT33 dims much more than the spot does, in both years. A reflection of NT33 would dim along with it. The spot also stays at about the same distance in every colour, while glare would spread out. [Details and limits](checks/NT33-ice-band/README.md).
-
-![The spot's brightness and distance against wavelength](images/nt33-ice-band.png)
-
-### Test on known moons
-
-The same method was run on objects whose moons are already known. It finds the moons of Lempo, 2002 UX25, Salacia and Borasisi in the directions their published orbits give. On 49 objects with no known moon it finds nothing that holds steady from one exposure to the next the way the spot beside 2004 NT33 does. [Details and limits](checks/NT33-known-moons/README.md).
+| Object | What it found |
+|---|---|
+| Orcus | Its moon Vanth, 1° from the expected direction |
+| 2001 XR254 | Its partner, 6° from the expected direction |
+| 2016 BP81 | Its partner. The direction couldn't be predicted |
+| Lempo, 2002 UX25, Salacia, Borasisi | Their moons, in about the right directions, using the closer follow-up test |
 
 ![The direction found in each exposure, for known moons, 2004 NT33 and objects with no known moon](images/nt33-known-moons-test.png)
 
-### More pictures
+It misses faint or very close moons, like those of Gonggong and Quaoar, and it missed the partner of 2003 HG57, which is barely visible in the images. So finding nothing means no *bright* moon, not no moon. [More on the known-moon test](checks/NT33-known-moons/README.md).
 
-- [All 8 exposures](images/nt33-all-8-exposures.png)
-- [Taking away the glare measured from other objects](images/nt33-glare-test.png)
-- [Fitting one source or two](images/nt33-one-or-two-sources.png)
-- [Testing the method on known moons](images/nt33-known-moons-test.png)
+### What it found
 
-### Older pictures
+| Object | What's there | How sure |
+|---|---|---|
+| [2004 NT33](checks/NT33-summary/README.md) | A spot about 12% as bright, seen in 2022 and 2024 | Strong candidate, not confirmed. Krishiv Thakuria [reported it first](https://skydex.org/2004-nt33-companion); I found it separately |
+| [2005 TB190](checks/TB190-faint-spot/README.md) | A spot about 1% as bright, seen on one date | A maybe. It could still be leftover glare, and Hubble images from 2010 show nothing there, though they would often miss something this faint |
 
-Gemini images from 2009 show a [hint of the same thing](checks/NT33-gemini/README.md), but not proof.
+![2004 NT33 (top) and 2005 TB190 (bottom), each exposure and the average](checks/TB190-faint-spot/look.png)
+
+No new moon turned up among the 23 later objects.
+
+## Looking for gas
+
+The [gas search](checks/gas-search/README.md) looked for a faint glow of carbon dioxide, methane or carbon monoxide around about 100 objects, mostly the same ones.
+
+It finds the gas around bodies already known to leak it, such as Chiron and comet 450P/LONEOS, in about the published amounts. It found no new leak. For objects closer than 25 au that is a useful limit. Farther out it is a weak one.
+
+![CO2 glow around comet 450P/LONEOS in four exposures](checks/gas-search/results/map_LONEOS_PRISM_CO2.png)
 
 ## What's here
 
-- `search/`: the first moon search, 81 objects
-- `checks/23-more-objects/`: the same moon search on 23 more
+- `search/`: the moon search, with code
+- `checks/23-more-objects/`: the same search on 23 more objects
 - `checks/gas-search/`: the gas search
-- `checks/NT33-*/`: tests of the spot beside 2004 NT33, with code: [technical notes](checks/NT33-review/README.md), [glare](checks/NT33-glare/README.md), [known moons](checks/NT33-known-moons/README.md), [ice band](checks/NT33-ice-band/README.md) and [Gemini](checks/NT33-gemini/README.md)
-- `measurements/` and `images/`: numbers and pictures for 2004 NT33
+- `checks/NT33-summary/`: the 2004 NT33 candidate. The other `checks/NT33-*` folders, `images/` and `measurements/` are its detailed tests
+- `checks/TB190-faint-spot/`: the 2005 TB190 spot
 
 ## Data
 
-James Webb Space Telescope, through the public [MAST archive](https://mast.stsci.edu/). The 2004 NT33 images come from programmes 2418 (PI Noemí Pinilla-Alonso) and 4627 (PI Michael E. Brown). The other programmes are listed with each search.
+James Webb Space Telescope, through the public [MAST archive](https://mast.stsci.edu/). The programmes are listed with each search.

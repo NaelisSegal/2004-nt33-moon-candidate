@@ -1,6 +1,6 @@
 # The spot's brightness and distance, step by step in wavelength
 
-Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one find, the spot beside 2004 NT33.
+Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one candidate, [the spot beside 2004 NT33](../NT33-summary/README.md).
 
 22 December 2026. A re-measurement from the exposure cubes with code written separately from the other checks. It was done by an AI (Claude), on the same Webb exposures, so it is not outside confirmation.
 

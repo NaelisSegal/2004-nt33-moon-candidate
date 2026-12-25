@@ -1,6 +1,6 @@
 # 2004 NT33 in Gemini pictures from 2009
 
-Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one find, the spot beside 2004 NT33.
+Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one candidate, [the spot beside 2004 NT33](../NT33-summary/README.md).
 
 Gemini North took pictures of 2004 NT33 on 24 June and 6 August 2009 (programmes GN-2009A-Q-6 and GN-2009B-Q-30, PI Chadwick Trujillo). They are not sharp enough to show a moon 0.25″ away as its own dot, but one would make NT33 look slightly stretched compared with stars.
 

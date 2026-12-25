@@ -1,0 +1,31 @@
+58 objects with 4 steps, px 0.1
+A. objects with a strongest place > 6x scatter, or bright at TB190 place
+   2007OC10 roll 219 382.0x at 0.47" sky 291 det (-0.45,0.15) at TB190 place 2.81%, by exposure [5.98 0.83 2.37 2.07]
+   2008NW4 roll 214 18.6x at 0.47" sky 143 det (0.45,0.15) at TB190 place -0.15%, by exposure [ 0.02 -0.15 -0.04 -0.41]
+   2014LV28 roll 212 6.0x at 0.49" sky 8 det (-0.20,-0.45) at TB190 place -0.07%, by exposure [ 0.05  0.11 -0.32 -0.12]
+   2002XV93 roll 42 11.9x at 0.47" sky 113 det (-0.45,0.15) at TB190 place -0.00%, by exposure [ 0.22 -0.18  0.04 -0.08]
+   1999RZ253 roll 205 86.9x at 0.30" sky 115 det (0.30,0.00) at TB190 place 0.31%, by exposure [0.07 0.18 0.59 0.42]
+   2003UR292 roll 217 668.8x at 0.49" sky 262 det (-0.35,0.35) at TB190 place 0.09%, by exposure [ 0.31 -0.    0.05 -0.  ]
+   2010KR59 roll 62 3577.4x at 0.40" sky 332 det (0.40,0.00) at TB190 place 1.97%, by exposure [3.81 0.81 1.23 2.02]
+   HUYA roll 51 31.3x at 0.49" sky 186 det (-0.35,-0.35) at TB190 place 0.04%, by exposure [ 0.27  0.12 -0.12 -0.1 ]
+   2003MW12 roll 47 17.4x at 0.27" sky 249 det (0.10,-0.25) at TB190 place 0.14%, by exposure [0.12 0.24 0.17 0.03]
+   2005EF298 roll 254 135.7x at 0.28" sky 299 det (-0.20,0.20) at TB190 place 0.25%, by exposure [0.18 0.35 0.17 0.3 ]
+   TB190 det place (-0.25,-0.25)
+B. sky motion of TB190 (arcsec E,N) from step 1: [(0.0, 0.0), (-0.087, -0.077), (-0.176, -0.157), (-0.262, -0.234)]
+C. place and brightness by colour, 4 exposures averaged
+   0.85-1.6 best 0.32" sky 334 9.8x | at the main place 0.69% = 7.2x
+   1.6-2.45 best 0.32" sky 334 9.0x | at the main place 0.70% = 7.1x
+   0.85-2.45 best 0.35" sky 341 9.7x | at the main place 0.72% = 9.7x
+   0.7-1.1 best 0.29" sky 327 8.2x | at the main place 0.66% = 5.5x
+   1.1-1.45 best 0.32" sky 334 9.1x | at the main place 0.69% = 7.9x
+   2.0-2.45 best 0.32" sky 334 7.5x | at the main place 0.64% = 7.2x
+   3.3-4.2 best 0.43" sky 275 3.2x | at the main place 0.35% = 1.3x
+D. each exposure: brightest place in % (not scatter-weighted)
+   1 0.29" sky 327 1.50%
+   2 0.27" sky 317 1.96%
+   3 0.29" sky 327 1.59%
+   4 0.29" sky 327 1.68%
+E. use only the 12 most similar objects as reference, by core shape
+   nearest 6 TB190 by exposure % [0.65 0.62 0.74 0.97] mean 0.74; others median 0.00 scatter 0.06, brighter 2 of 50
+   nearest 12 TB190 by exposure % [0.65 0.64 0.75 0.98] mean 0.75; others median -0.00 scatter 0.06, brighter 2 of 50
+   nearest 25 TB190 by exposure % [0.62 0.65 0.71 0.98] mean 0.74; others median -0.00 scatter 0.05, brighter 2 of 50

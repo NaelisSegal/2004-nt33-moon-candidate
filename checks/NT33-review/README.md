@@ -1,6 +1,6 @@
 # A candidate satellite of (444030) 2004 NT33
 
-Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one find, the spot beside 2004 NT33.
+Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one candidate, [the spot beside 2004 NT33](../NT33-summary/README.md).
 
 Analysis of public JWST data on 18 December 2026. The evidence favors a second co-moving source. Gravitational binding and an orbit remain open. Krishiv Thakuria reported the candidate first ([Skydex, 17 December 2026](https://skydex.org/2004-nt33-companion)); this analysis was made separately. No observation request or official discovery report has been submitted.
 

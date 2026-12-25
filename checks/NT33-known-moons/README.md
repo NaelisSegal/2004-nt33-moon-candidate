@@ -1,6 +1,6 @@
-# Testing the NT33 method on known moons
+# Testing the method on known moons
 
-Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one find, the spot beside 2004 NT33.
+Part of [Looking for moons and gas around distant icy worlds](../../README.md). The fit was first made to test [the spot beside 2004 NT33](../NT33-summary/README.md); here it is run on known moons.
 
 21 December 2026. A specialist who looked at the candidate suggested checking the method on objects that are known to have bright moons. This folder does that. The work was done by an AI (Claude) and has not been checked by anyone else.
 

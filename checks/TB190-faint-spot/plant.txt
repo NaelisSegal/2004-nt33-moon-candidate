@@ -1,0 +1,24 @@
+1% 2013LU28 planted 184 found [269, 61, 225, 87] dist [0.2, 0.2, 0.2, 0.2] right way in 0 of 4 
+1% 2004XA192 planted 342 found [252, 359, 172, 318] dist [0.2, 0.2, 0.2, 0.2] right way in 1 of 4 
+1% 2005RN43 planted 298 found [73, 284, 91, 297] dist [0.2, 0.2, 0.2, 0.2] right way in 2 of 4 
+1% 2004TY364 planted 10 found [14, 49, 6, 268] dist [0.25, 0.2, 0.2, 0.2] right way in 2 of 4 
+1% 2002TC302 planted 119 found [118, 42, 164, 37] dist [0.29, 0.2, 0.2, 0.2] right way in 1 of 4 
+1% 2003UZ413 planted 163 found [74, 319, 64, 315] dist [0.2, 0.2, 0.2, 0.2] right way in 0 of 4 
+1% 2002XV93 planted 73 found [117, 317, 129, 330] dist [0.2, 0.2, 0.2, 0.2] right way in 0 of 4 
+== 1%: strong test passes 0 of 7
+2% 2013LU28 planted 342 found [270, 61, 226, 87] dist [0.2, 0.2, 0.2, 0.2] right way in 0 of 4 
+2% 2004XA192 planted 112 found [146, 360, 171, 317] dist [0.2, 0.2, 0.2, 0.2] right way in 0 of 4 
+2% 2005RN43 planted 147 found [74, 282, 93, 298] dist [0.2, 0.2, 0.2, 0.2] right way in 0 of 4 
+2% 2004TY364 planted 271 found [272, 272, 270, 269] dist [0.33, 0.26, 0.28, 0.21] right way in 4 of 4 
+2% 2002TC302 planted 284 found [287, 286, 165, 36] dist [0.29, 0.32, 0.2, 0.2] right way in 2 of 4 
+2% 2003UZ413 planted 48 found [70, 57, 46, 315] dist [0.2, 0.2, 0.2, 0.2] right way in 2 of 4 
+2% 2002XV93 planted 94 found [113, 317, 125, 330] dist [0.2, 0.2, 0.2, 0.2] right way in 1 of 4 
+== 2%: strong test passes 0 of 7
+5% 2013LU28 planted 52 found [54, 56, 51, 51] dist [0.34, 0.32, 0.32, 0.29] right way in 4 of 4 PASS
+5% 2004XA192 planted 152 found [155, 149, 168, 155] dist [0.31, 0.34, 0.2, 0.31] right way in 4 of 4 
+5% 2005RN43 planted 198 found [200, 202, 198, 296] dist [0.33, 0.22, 0.33, 0.2] right way in 3 of 4 
+5% 2004TY364 planted 194 found [192, 192, 195, 191] dist [0.33, 0.33, 0.32, 0.33] right way in 4 of 4 PASS
+5% 2002TC302 planted 109 found [109, 108, 108, 109] dist [0.31, 0.33, 0.32, 0.33] right way in 4 of 4 PASS
+5% 2003UZ413 planted 145 found [146, 146, 146, 145] dist [0.33, 0.33, 0.34, 0.33] right way in 4 of 4 PASS
+5% 2002XV93 planted 270 found [271, 273, 272, 271] dist [0.31, 0.28, 0.32, 0.28] right way in 4 of 4 PASS
+== 5%: strong test passes 5 of 7
