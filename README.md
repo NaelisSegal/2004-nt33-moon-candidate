@@ -1,6 +1,8 @@
 # A possible moon of 2004 NT33
 
-2004 NT33 is an icy object about 420 km wide, out past Neptune. Public James Webb images from December 2022 and November 2024 show a faint spot right beside it, about 12% as bright in the same infrared band. It may be a moon nobody has reported.
+2004 NT33 is an icy object about 420 km wide, out past Neptune. Public James Webb images from December 2022 and November 2024 show a faint spot right beside it, about 12% as bright in the same infrared band. It may be a moon.
+
+Krishiv Thakuria reported the same candidate first ([Skydex, 17 December 2026](https://skydex.org/2004-nt33-companion)). I found it separately and learned of their work afterwards.
 
 I used Claude to look through public Webb images of 81 distant objects for hidden moons or pairs, and this was the strongest one.
 
