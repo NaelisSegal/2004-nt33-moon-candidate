@@ -1,4 +1,4 @@
-# The search that found it
+# The scan
 
 This looked for anything sitting next to each of 81 distant objects in public Webb NIRSpec IFU prism images, from programmes 1191, 1272, 1273, 2418 and 4665. It fits and removes the main object's own light, then looks for a second point of light.
 
