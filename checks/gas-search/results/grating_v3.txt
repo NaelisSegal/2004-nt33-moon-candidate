@@ -1,0 +1,31 @@
+6 objects
+
+CO2: n 6, strengths median 1.38 sd 1.41; >3.5: 0, <-3.5: 0; largest at wrong places: max 3.9 min -2.3
+   2013LU28    G395M r 8.8 strength   1.9 pos 4/4 peak +0.000 Q 3.4e+24+-1.8e+24 ice 0.10 wrong -1.2..2.1
+   2008FC76    G395M r 13.3 strength   1.7 pos 2/2 peak -0.030 Q 1.9e+25+-1.1e+25 ice 0.22 wrong -1.2..1.7
+   ERIS        G395M r 95.8 strength   1.6 pos 1/2 peak -0.004 Q 4.7e+27+-2.9e+27 ice 0.00 wrong -1.5..1.9
+   HAUMEA      G395M r 50.1 strength   1.1 pos 2/4 peak +0.027 Q 1.5e+26+-1.3e+26 ice 0.05 wrong -2.3..3.4
+   2013XZ8     G395M r 8.8 strength  -1.2 pos 0/2 peak -0.030 Q -6.4e+24+-5.1e+24 ice 0.03 wrong -0.8..3.9
+   2004NT33    G395M r 39.9 strength  -1.5 pos 1/4 peak +0.027 Q -4.6e+25+-3.2e+25 ice 0.14 wrong -1.8..2.4
+   2004NT33    G395M r 39.9 strength  -1.5 pos 1/4 peak +0.027 Q -4.6e+25+-3.2e+25 ice 0.14 wrong -1.8..2.4
+   2013XZ8     G395M r 8.8 strength  -1.2 pos 0/2 peak -0.030 Q -6.4e+24+-5.1e+24 ice 0.03 wrong -0.8..3.9
+   HAUMEA      G395M r 50.1 strength   1.1 pos 2/4 peak +0.027 Q 1.5e+26+-1.3e+26 ice 0.05 wrong -2.3..3.4
+
+CH4: n 5, strengths median 0.09 sd 0.37; >3.5: 0, <-3.5: 0; largest at wrong places: max 2.3 min -1.5
+   2004NT33    G395M r 39.9 strength   0.6 pos 3/4 peak +0.053 Q 7.8e+25+-1.2e+26 ice 0.14 wrong -0.4..2.1
+   2013LU28    G395M r 8.8 strength   0.4 pos 3/4 peak -0.005 Q 5.1e+24+-1.2e+25 ice 0.10 wrong -1.0..2.3
+   2008FC76    G395M r 13.3 strength   0.1 pos 1/1 peak +0.004 Q 2.0e+25+-2.2e+26 ice 0.22 wrong -0.8..0.9
+   HAUMEA      G395M r 50.1 strength  -0.2 pos 3/4 peak +0.085 Q -3.4e+26+-1.4e+27 ice 0.05 wrong -1.5..1.8
+   2013XZ8     G395M r 8.8 strength  -0.3 pos 0/1 peak -0.109 Q -8.2e+24+-2.7e+25 ice 0.03 wrong -1.2..1.7
+   2013XZ8     G395M r 8.8 strength  -0.3 pos 0/1 peak -0.109 Q -8.2e+24+-2.7e+25 ice 0.03 wrong -1.2..1.7
+   HAUMEA      G395M r 50.1 strength  -0.2 pos 3/4 peak +0.085 Q -3.4e+26+-1.4e+27 ice 0.05 wrong -1.5..1.8
+   2008FC76    G395M r 13.3 strength   0.1 pos 1/1 peak +0.004 Q 2.0e+25+-2.2e+26 ice 0.22 wrong -0.8..0.9
+
+CO: n 4, strengths median -1.16 sd 0.88; >3.5: 0, <-3.5: 0; largest at wrong places: max 2.5 min -1.7
+   2013XZ8     G395M r 8.8 strength   0.2 pos 2/2 peak +0.053 Q 6.7e+25+-3.3e+26 ice 0.03 wrong -1.4..2.5
+   HAUMEA      G395M r 50.1 strength  -0.9 pos 1/4 peak -0.071 Q -3.4e+27+-3.6e+27 ice 0.05 wrong -1.4..1.1
+   2013LU28    G395M r 8.8 strength  -1.4 pos 0/3 peak +0.069 Q -9.8e+25+-7.0e+25 ice 0.10 wrong -1.7..1.2
+   2004NT33    G395M r 39.9 strength  -2.2 pos 0/4 peak +0.069 Q -1.2e+27+-5.2e+26 ice 0.14 wrong -1.7..1.7
+   2004NT33    G395M r 39.9 strength  -2.2 pos 0/4 peak +0.069 Q -1.2e+27+-5.2e+26 ice 0.14 wrong -1.7..1.7
+   2013LU28    G395M r 8.8 strength  -1.4 pos 0/3 peak +0.069 Q -9.8e+25+-7.0e+25 ice 0.10 wrong -1.7..1.2
+   HAUMEA      G395M r 50.1 strength  -0.9 pos 1/4 peak -0.071 Q -3.4e+27+-3.6e+27 ice 0.05 wrong -1.4..1.1

@@ -1,0 +1,18 @@
+CO2 planted 0 x noise: 6 objects, candidate 0%, look closer or better 0% 
+CO2 planted 6 x noise: 6 objects, candidate 67%, look closer or better 100% share back 0.98
+CO2 planted 8 x noise: 6 objects, candidate 100%, look closer or better 100% share back 0.98
+CO2 planted 10 x noise: 6 objects, candidate 100%, look closer or better 100% share back 0.99
+CO2 planted 12 x noise: 6 objects, candidate 100%, look closer or better 100% share back 0.99
+CO2 planted 15 x noise: 6 objects, candidate 100%, look closer or better 100% share back 0.99
+CH4 planted 0 x noise: 5 objects, candidate 0%, look closer or better 0% 
+CH4 planted 6 x noise: 5 objects, candidate 40%, look closer or better 60% share back 0.99
+CH4 planted 8 x noise: 5 objects, candidate 60%, look closer or better 60% share back 0.99
+CH4 planted 10 x noise: 5 objects, candidate 60%, look closer or better 60% share back 1.00
+CH4 planted 12 x noise: 5 objects, candidate 60%, look closer or better 60% share back 1.01
+CH4 planted 15 x noise: 5 objects, candidate 60%, look closer or better 60% share back 1.01
+CO planted 0 x noise: 4 objects, candidate 0%, look closer or better 0% 
+CO planted 6 x noise: 4 objects, candidate 25%, look closer or better 50% share back 1.01
+CO planted 8 x noise: 4 objects, candidate 25%, look closer or better 50% share back 1.00
+CO planted 10 x noise: 4 objects, candidate 75%, look closer or better 75% share back 1.01
+CO planted 12 x noise: 4 objects, candidate 75%, look closer or better 75% share back 1.02
+CO planted 15 x noise: 4 objects, candidate 75%, look closer or better 75% share back 1.01

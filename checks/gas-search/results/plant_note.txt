@@ -1,0 +1,1 @@
+plant_result.txt is the raw output. Its "share back" column was divided by 6 once too often (the stored planted size already included the 6): 0.19 means about 1.1. limits.py is fixed; plant_result_g.txt is right. Pass rates were not affected.

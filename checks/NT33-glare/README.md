@@ -1,5 +1,7 @@
 # Testing asymmetric glare at (444030) 2004 NT33
 
+Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one find, the spot beside 2004 NT33.
+
 Follow-up to the NT33-review analysis, 19 December 2026.
 
 The original fit allowed an elliptical but centrosymmetric light pattern. This follow-up lets the primary be asymmetric. The two tests use the same JWST exposures, so their results are correlated. Neither is a formal significance calculation.

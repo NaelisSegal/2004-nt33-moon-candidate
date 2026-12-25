@@ -1,4 +1,6 @@
-# The search that found it
+# The first moon search: 81 objects
+
+Part of [Looking for moons and gas around distant icy worlds](../README.md). Its strongest find was the spot beside 2004 NT33. The same search was later run on [23 more objects](../checks/23-more-objects/README.md).
 
 This looked for anything sitting next to each of 81 distant objects in public Webb NIRSpec IFU prism images, from programmes 1191, 1272, 1273, 2418 and 4665. It fits and removes the main object's own light, then looks for a second point of light.
 

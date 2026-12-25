@@ -1,0 +1,29 @@
+check 2001XR254 2007-09-17 pred -0.304 0.152 Hubble -0.3043 0.1517
+check 2001XR254 2007-12-05 pred 0.103 0.014 Hubble -0.1032 -0.0138
+check 2001XR254 2009-12-12 pred -0.044 0.105 Hubble -0.0447 0.1044
+check ORCUS 2006-10-31 pred 0.227 -0.113 Hubble 0.226 -0.11307
+check ORCUS 2006-11-16 pred -0.037 0.241 Hubble -0.03718 0.24113
+check ORCUS 2015-04-05 pred -0.078 0.226 Hubble -0.0785 0.2297
+1992QB1    dist 41.6 au  0.25"=7542 km  moves 0.58" across its exposures
+2001XR254  dist 43.5 au  0.25"=7879 km  moves 0.51" across its exposures  MOON 0.273" PA 303 / 0.301" PA 303 / 0.326" PA 304 (phase +-6.9 deg)
+2002WL21   dist 42.1 au  0.25"=7635 km  moves 0.14" across its exposures
+2003HG57   dist 42.3 au  0.25"=7672 km  moves 0.13" across its exposures  measured sep 13200 km = 0.43"
+2006QE181  dist 41.7 au  0.25"=7553 km  moves 0.84" across its exposures
+2006RJ103  dist 29.8 au  0.25"=5411 km  moves 0.48" across its exposures
+2007VL305  dist 28.0 au  0.25"=5080 km  moves 2.70" across its exposures
+2008LC18   dist 31.7 au  0.25"=5742 km  moves 4.19" across its exposures
+2010TS191  dist 28.3 au  0.25"=5131 km  moves 1.32" across its exposures
+2011HM102  dist 28.5 au  0.25"=5170 km  moves 2.32" across its exposures
+2011JY31   dist 42.2 au  0.25"=7652 km  moves 2.92" across its exposures  sep 199 km = 0.0065"
+2011SO277  dist 29.8 au  0.25"=5406 km  moves 2.96" across its exposures
+2011UG412  dist 44.2 au  0.25"=8010 km  moves 0.69" across its exposures
+2011WG157  dist 30.4 au  0.25"=5508 km  moves 1.49" across its exposures
+2013GD138  dist 39.1 au  0.25"=7097 km  moves 0.73" across its exposures
+2013KY18   dist 29.0 au  0.25"=5254 km  moves 0.79" across its exposures
+2013UB18   dist 43.8 au  0.25"=7946 km  moves 0.80" across its exposures
+2013VX30   dist 27.1 au  0.25"=4914 km  moves 2.61" across its exposures
+2015GM58   dist 42.8 au  0.25"=7758 km  moves 0.17" across its exposures
+2015VE169  dist 43.5 au  0.25"=7885 km  moves 0.58" across its exposures
+2016BP81   dist 43.3 au  0.25"=7845 km  moves 0.46" across its exposures  measured sep 11300 km = 0.36"
+ORCUS      dist 48.1 au  0.25"=8720 km  moves 0.58" across its exposures  MOON 0.221" PA 142 / 0.221" PA 142 / 0.221" PA 143 (phase +-0.5 deg)
+VARUNA     dist 43.7 au  0.25"=7933 km  moves 0.36" across its exposures

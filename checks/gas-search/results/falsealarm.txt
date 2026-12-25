@@ -1,0 +1,3 @@
+CO2: 891 wrong-wavelength tries, look closer 5, candidate 0; expected look-closers in 98 real tries 0.5
+CH4: 198 wrong-wavelength tries, look closer 0, candidate 0; expected look-closers in 98 real tries 0.0
+CO: 486 wrong-wavelength tries, look closer 1, candidate 0; expected look-closers in 98 real tries 0.2

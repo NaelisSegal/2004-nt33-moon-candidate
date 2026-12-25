@@ -1,5 +1,7 @@
 # The spot's brightness and distance, step by step in wavelength
 
+Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one find, the spot beside 2004 NT33.
+
 22 December 2026. A re-measurement from the exposure cubes with code written separately from the other checks. It was done by an AI (Claude), on the same Webb exposures, so it is not outside confirmation.
 
 Two questions. Does the spot dim along with 2004 NT33 where water ice absorbs light, as a reflection of NT33 would? And does its distance grow with wavelength, as a diffraction pattern would?

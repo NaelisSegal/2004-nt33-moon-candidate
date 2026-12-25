@@ -1,5 +1,7 @@
 # Testing the NT33 method on known moons
 
+Part of [Looking for moons and gas around distant icy worlds](../../README.md). This page tests one find, the spot beside 2004 NT33.
+
 21 December 2026. A specialist who looked at the candidate suggested checking the method on objects that are known to have bright moons. This folder does that. The work was done by an AI (Claude) and has not been checked by anyone else.
 
 The question: does the pair fit that shows a second source beside 2004 NT33 also show known moons where their published orbits put them, and does it stay quiet on objects with no moon?
